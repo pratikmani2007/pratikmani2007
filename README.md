@@ -1,156 +1,296 @@
+<!-- ROYAL OBSIDIAN | PROFILE HEADER -->
+
 <div align="center">
-
-# PRATIK MANI
-
-**Computer Science Student | Adamas University**
-
-Learning through building. Growing through experimentation.
-
-<img src="https://img.shields.io/badge/BASED_IN-INDIA-C6A66B?style=flat-square&labelColor=111111" />
-<img src="https://img.shields.io/badge/FOCUS-COMPUTER_SCIENCE-C6A66B?style=flat-square&labelColor=111111" />
-<img src="https://img.shields.io/badge/STATUS-LEARNING_AND_BUILDING-C6A66B?style=flat-square&labelColor=111111" />
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=175&color=0B0D10&text=PRATIK%20MANI&fontSize=48&fontColor=E8E2D8&desc=COMPUTER%20SCIENCE%20STUDENT%20%7C%20ADAMAS%20UNIVERSITY&descSize=13&descAlignY=72&stroke=C6A66B&strokeWidth=1" width="100%" alt="Pratik Mani"/>
+  <br>
+  <p><i>Learning through building. Growing through experimentation.</i></p>
+  <br>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
 
-## About Me
+## 01 / ABOUT ME
 
-I am a first-year B.Tech Computer Science and Engineering student at **Adamas University**, interested in software development, artificial intelligence, creative technology and building practical digital experiences.
+<table width="100%" border="0" cellpadding="12">
+<tr>
+<td width="65%" valign="top">
 
-I enjoy exploring ideas, participating in technical competitions and turning concepts into working projects. My development journey currently combines programming fundamentals, AI-assisted development, version control and deployment.
+I am a first-year **B.Tech Computer Science and Engineering student at Adamas University**, interested in software development, artificial intelligence, creative technology and building practical digital experiences.
 
-I believe the best way to learn technology is to experiment, build, make mistakes and keep improving.
+I enjoy exploring ideas, participating in technical competitions and turning concepts into working projects.
 
-**Currently:** Strengthening my programming fundamentals and developing a deeper understanding of the technologies behind the projects I build.
+My development journey currently combines programming fundamentals, AI-assisted development, version control and deployment.
 
-## Technical Foundation
+I believe the best way to learn technology is to experiment, build, make mistakes and continuously improve.
+
+</td>
+<td width="35%" valign="top" align="center">
+
+**CURRENT FOCUS**
+
+Programming fundamentals
+
+Software development
+
+AI-assisted development
+
+Project building
+
+Problem-solving
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
+
+## 02 / TECHNICAL FOUNDATION
+
+<table width="100%" border="0" cellpadding="14">
+<tr>
+<td width="50%" valign="top">
 
 ### Programming Languages
 
-<p>
-<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=C6A66B" />
-<img src="https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=C6A66B" />
-<img src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=C6A66B" />
-</p>
+- Python
+- C
+- C++
+
+</td>
+<td width="50%" valign="top">
 
 ### Development Tools
 
-<p>
-<img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=C6A66B" />
-<img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=C6A66B" />
-<img src="https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=C6A66B" />
-<img src="https://img.shields.io/badge/Google_AI_Studio-111111?style=flat-square&logo=googlegemini&logoColor=C6A66B" />
-</p>
+- Git
+- GitHub
+- Vercel
+- Google AI Studio
 
-### AI-Assisted Project Exposure
+</td>
+</tr>
+</table>
 
-I have also worked on projects involving HTML, CSS, React, TypeScript and Vite through AI-assisted development workflows using Google AI Studio. I am continuing to develop my independent understanding of these technologies.
+### AI-Assisted Development Exposure
 
-## Selected Projects
+Through AI-assisted development workflows, I have worked on projects involving:
+
+`HTML` · `CSS` · `JavaScript` · `React` · `TypeScript` · `Vite`
+
+I am continuing to develop my independent understanding of these technologies and strengthen my programming foundations.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
+
+## 03 / SELECTED PROJECTS
 
 A selection of projects reflecting my interests in software, creative development and practical problem-solving.
 
+<table width="100%" border="0" cellpadding="16" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
+
 ### 01. THE LAST TRANSMISSION
 
-**Interactive Custom 404 Experience | Hack404**
+<sub>HACK404 · INTERACTIVE WEB EXPERIENCE</sub>
 
-An immersive abandoned-radio-station experience that transforms a conventional 404 error into an interactive environment.
+An abandoned-radio-station-inspired custom 404 experience featuring interactive radio frequencies, hidden discoveries, dynamic URL recognition, multilingual support and an endless-running mini-game.
 
-Features include dynamic URL recognition, multiple radio frequencies, hidden discoveries, multilingual support, atmospheric audio and an endless-running mini-game.
+**Technologies:** React, TypeScript, Vite, Web Audio API
 
-The application implements genuine HTTP 404 responses for nonexistent routes.
+<a href="https://the-lost-transmission-by-pratik.vercel.app">LIVE WEBSITE</a>
 
-- [Live Website](https://the-lost-transmission-by-pratik.vercel.app)
-- [Source Code](https://github.com/pratikmani2007/The-Last-Transmission-by-pratik)
-- [Project Demonstration](https://www.youtube.com/watch?v=2Jj16f6RFEo)
+<a href="https://github.com/pratikmani2007/The-Last-Transmission-by-pratik">SOURCE CODE</a>
+
+<a href="https://www.youtube.com/watch?v=2Jj16f6RFEo">VIDEO DEMONSTRATION</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 02. SCANNAI
 
-**AI-Powered Financial Communication Trust-Verification System | HackMatrix**
+<sub>HACKMATRIX · CYBERSECURITY PROJECT</sub>
 
-A project focused on identifying suspicious financial communication and helping users recognise potential scams through a structured verification system.
+An AI-powered financial communication trust-verification system focused on identifying suspicious communications and helping users recognise potential scams.
 
-- [Source Code](https://github.com/pratikmani2007/SCANNAI)
+**Technology:** Python
+
+<a href="https://github.com/pratikmani2007/SCANNAI">SOURCE CODE</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 03. GLAMUP MAKEUP STUDIO
 
-**Client Website Project**
+<sub>CLIENT PROJECT · WEB DEVELOPMENT</sub>
 
-A website developed for an actual client, providing practical experience in translating a client's requirements into a digital project.
+A website developed for an actual client, translating project requirements into a practical digital experience.
 
-- [Source Code](https://github.com/pratikmani2007/GLAMUP-MAKEUP-STUDIO)
+<a href="https://github.com/pratikmani2007/GLAMUP-MAKEUP-STUDIO">SOURCE CODE</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 04. ANIME GIRL PIXEL ART
 
-**Personal Creative Project**
+<sub>PERSONAL PROJECT · CREATIVE DEVELOPMENT</sub>
 
-A personal web project centred around customised anime-inspired character creation, combining my interest in anime with digital creativity.
+A personal creative project focused on customised anime-inspired character creation, combining digital experimentation with my interest in anime.
 
-- [Source Code](https://github.com/pratikmani2007/ANIME-GIRL-PIXEL-ART)
+<a href="https://github.com/pratikmani2007/ANIME-GIRL-PIXEL-ART">SOURCE CODE</a>
 
-## Community Leadership
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
+
+## 04 / COMMUNITY LEADERSHIP
+
+<div align="center">
 
 ### PIOMIX TECH ENTHUSIASTS
 
-**Founder | 120+ Members**
-
-I founded PIOMIX Tech Enthusiasts, a student-led technology community focused on connecting students with technical opportunities and learning resources.
-
-The community shares information about:
-
-- Online hackathons and coding competitions.
-- Technical events and challenges.
-- Programming platforms and learning resources.
-- Opportunities for students to explore emerging technologies.
-
-Building this community has helped me develop communication, coordination and community-building experience alongside my technical learning.
-
-- [Community Website Source Code](https://github.com/pratikmani2007/PIOMIX-TECH-ENTHUSIASTS)
-
-## Hackathons & Competitions
-
-I have participated in the following competitions and hackathons, submitted entries or solutions, and received participation certificates.
-
-| No. | Competition / Event |
-|:---:|---|
-| 01 | CodeHack India – National Level Hackathon |
-| 02 | Tata Quiz |
-| 03 | Game On Night: Imagine The Impossible |
-| 04 | ChatGPT AI QuizOff |
-| 05 | Consularium – The McKinsey Consulting Event |
-| 06 | Gemini Quiz War |
-| 07 | RAKSHAM – AI Cybersecurity Hackathon |
-| 08 | Mavehrick 4.0 |
-| 09 | Gemini Quizwar 2026 |
-| 10 | Armageddon – Strategy Case Competition |
-| 11 | Finvesta – TFS Case Competition |
-
-Each participation has been an opportunity to explore different problem domains, test my knowledge and gain experience beyond the classroom.
-
-## Beyond the Code
-
-Technology is not my only interest.
-
-- **Anime:** An enthusiastic anime fan who enjoys exploring different stories, art styles and characters.
-- **Japanese Culture:** Interested in Japanese culture, creativity and traditions.
-- **Creative Design:** Fascinated by digital art, visual experiences and creative experimentation.
-- **Dream Destination:** Japan.
-
-## GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pratikmani2007&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=C6A66B&text_color=E8E2D8&icon_color=C6A66B&rank_icon=github" alt="Pratik Mani's GitHub statistics" />
+**FOUNDER · 120+ MEMBERS**
 
 </div>
 
----
+PIOMIX Tech Enthusiasts is a student-led technology community founded to connect students with technical opportunities, learning resources and development activities.
+
+The community focuses on:
+
+<table width="100%" border="0" cellpadding="10">
+<tr>
+<td width="50%" valign="top">
+
+- Online hackathons
+- Coding competitions
+- Technical events
+
+</td>
+<td width="50%" valign="top">
+
+- Programming resources
+- Student opportunities
+- Technology updates
+
+</td>
+</tr>
+</table>
+
+Building this community has helped me develop communication, coordination and community-building experience alongside my technical learning.
+
+<div align="center">
+  <a href="https://github.com/pratikmani2007/PIOMIX-TECH-ENTHUSIASTS">VIEW COMMUNITY WEBSITE SOURCE</a>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
+
+## 05 / HACKATHONS & COMPETITIONS
+
+Participated in the following hackathons, competitions and technical events, submitting solutions or entries and receiving participation certificates.
+
+<table width="100%" border="0" cellpadding="10">
+<tr>
+<td width="50%" valign="top">
+
+**01.** CodeHack India  
+National Level Hackathon
+
+**02.** Tata Quiz
+
+**03.** Game On Night  
+Imagine The Impossible
+
+**04.** ChatGPT AI QuizOff
+
+**05.** Consularium  
+The McKinsey Consulting Event
+
+**06.** Gemini Quiz War
+
+</td>
+<td width="50%" valign="top">
+
+**07.** RAKSHAM  
+AI Cybersecurity Hackathon
+
+**08.** Mavehrick 4.0
+
+**09.** Gemini Quizwar 2026
+
+**10.** Armageddon  
+Strategy Case Competition
+
+**11.** Finvesta  
+TFS Case Competition
+
+</td>
+</tr>
+</table>
+
+Each participation has helped me explore different problem domains, challenge my understanding and gain practical experience beyond the classroom.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
+
+## 06 / BEYOND THE CODE
+
+<table width="100%" border="0" cellpadding="14">
+<tr>
+<td width="33%" valign="top" align="center">
+
+**ANIME**
+
+An enthusiastic anime fan who enjoys different stories, artistic styles and characters.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**CREATIVITY**
+
+Interested in creative design, digital experiences and visual experimentation.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**JAPAN**
+
+Fascinated by Japanese culture, traditions and creativity.
+
+Dream destination: Japan.
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
+
+## 07 / GITHUB OVERVIEW
 
 <div align="center">
 
-**PRATIK MANI**
+<img width="70%" src="https://github-readme-stats.vercel.app/api?username=pratikmani2007&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=C6A66B&text_color=E8E2D8&icon_color=C6A66B&rank_icon=github" alt="GitHub Statistics"/>
 
-*Building ideas. Learning continuously. Creating with purpose.*
+<br><br>
+
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratikmani2007&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=C6A66B&text_color=E8E2D8" alt="Most Used Languages"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C6A66B" width="100%" alt="Gold divider"/>
+
+<div align="center">
+
+## PRATIK MANI
+
+<i>Build with curiosity. Learn with consistency. Create with purpose.</i>
+
+<br>
+
+<sub>COMPUTER SCIENCE STUDENT · ADAMAS UNIVERSITY</sub>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0B0D10&section=footer&stroke=C6A66B&strokeWidth=1" width="100%" alt="Footer"/>
 
 </div>
