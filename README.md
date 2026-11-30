@@ -98,7 +98,7 @@ An abandoned-radio-station-inspired custom 404 experience featuring interactive 
 
 <a href="https://the-lost-transmission-by-pratik.vercel.app">LIVE WEBSITE</a>
 
-<a href="https://github.com/pratikmani2007/The-Last-Transmission-by-pratik">SOURCE CODE</a>
+<a href="https://github.com/pratikmani2007/The-Lost-Transmission-by-pratik">SOURCE CODE</a>
 
 <a href="https://www.youtube.com/watch?v=2Jj16f6RFEo">VIDEO DEMONSTRATION</a>
 
@@ -138,6 +138,7 @@ A website developed for an actual client, translating project requirements into 
 A personal creative project focused on customised anime-inspired character creation, combining digital experimentation with my interest in anime.
 
 <a href="https://github.com/pratikmani2007/ANIME-GIRL-PIXEL-ART">SOURCE CODE</a>
+<a href="https://pixel-waifu-by-pratik.vercel.app">LIVE WEBSITE</a>
 
 </td>
 </tr>
@@ -181,6 +182,7 @@ The community focuses on:
 Building this community has helped me develop communication, coordination and community-building experience alongside my technical learning.
 
 <div align="center">
+  <a href="https://piomix-tech-enthusiasts-by-pratik.vercel.app">COMMUNITY PAGE</a>
   <a href="https://github.com/pratikmani2007/PIOMIX-TECH-ENTHUSIASTS">VIEW COMMUNITY WEBSITE SOURCE</a>
 </div>
 
