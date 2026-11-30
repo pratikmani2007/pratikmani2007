@@ -137,7 +137,8 @@ A website developed for an actual client, translating project requirements into 
 
 A personal creative project focused on customised anime-inspired character creation, combining digital experimentation with my interest in anime.
 
-<a href="https://github.com/pratikmani2007/ANIME-GIRL-PIXEL-ART">SOURCE CODE</a>
+<a href="https://github.com/pratikmani2007/ANIME-GIRL-PIXEL-ART-.git">SOURCE CODE</a>
+
 <a href="https://pixel-waifu-by-pratik.vercel.app">LIVE WEBSITE</a>
 
 </td>
